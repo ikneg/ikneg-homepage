@@ -3,8 +3,19 @@ body {
     margin: 0 auto;
     padding: 2rem 1rem;
     color: #242933;
-    font-family: system-ui, sans-serif;
+    font-family: "MS gothic";
     line-height: 1.7;
+    background-image: url("img/okusuru-zentail.png");
+    background-size: 200px;
+
+}
+
+.container {
+    max-width: 768px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 30px;
+    opacity: 0.9;
 }
 
 h1 {
