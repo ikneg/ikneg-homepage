@@ -4,9 +4,7 @@ body {
     padding: 2rem 1rem;
     color: #242933;
     font-family: "MS gothic";
-    line-height: 1.7;
-    background-image: url("img/logo.png");
-    background-size: 400px;
+    background: #ffc1cc;
 
 }
 
