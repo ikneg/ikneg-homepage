@@ -3,14 +3,25 @@ body {
     margin: 0 auto;
     padding: 2rem 1rem;
     color: #242933;
-    font-family: "MS gothic";
-    background: #ffc1cc;
+    font-family: "MS Gothic", monospace;
+    background: #fff;
+}
 
+.bg-ascii {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    margin: 0;
+    overflow: hidden;
+    pointer-events: none;
+    user-select: none;
+    color: rgba(0, 0, 0, 0.14);
+    font-family: monospace;
+    font-size: 10px;
+    line-height: 1;
 }
 
 .container {
-    max-width: 768px;
-    margin: 0 auto;
     background-color: #fff;
     padding: 30px;
 }
@@ -30,6 +41,10 @@ img {
     height: auto;
     vertical-align: middle;
     margin-block: 0.4rem;
+}
+
+.profile-img {
+    width: 200px;
 }
 
 ul {
